@@ -17,8 +17,9 @@ Data Structures and Algorithms using Python, advanced SQL, data engineering conc
 Outside technology, I'm an NCC cadet, competitive basketball player, an athlete and an innovation enthusiast. I enjoy exploring ideas beyond my usual domain and turning them into something practical. I enjoy learning new things!
 
 ## 🌐 Connect with me:
-[LinkedIn](https://www.linkedin.com/in/mokshasree)
-[Email](mailto:mmokshasree20@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mokshasree)
+
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mmokshasree20@gmail.com)
 
 ## 💻 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
