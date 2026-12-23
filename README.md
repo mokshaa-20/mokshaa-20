@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 About Me:
+🎓 Final-year Information Technology undergraduate | Hyderabad, India
 
-<!--
-**mokshaa-20/mokshaa-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔭 I'm currently working on:
+Building data engineering and machine learning projects, exploring Databricks, developing end-to-end data pipelines, and experimenting with practical AI applications.
 
-Here are some ideas to get you started:
+### 👯 I'm looking to collaborate on
+Open-source projects, Python-based applications, data engineering workflows, AI/ML projects, and innovative ideas that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🤝 I'm looking for help with
+Improving my problem-solving skills, DSA and understanding scalable system design.
+
+### 🌱 I'm currently learning
+Data Structures and Algorithms using Python, advanced SQL, data engineering concepts, machine learning workflows, and cloud-based data platforms.
+
+### ⚡ Fun fact
+Outside technology, I'm an NCC cadet, competitive basketball player, an athlete and an innovation enthusiast. I enjoy exploring ideas beyond my usual domain and turning them into something practical. I enjoy learning new things!
+
+## 🌐 Connect with me:
+[LinkedIn](https://www.linkedin.com/in/mokshasree)
+[Email](mailto:mmokshasree20@gmail.com)
+
+## 💻 Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+⭐ Always learning, building, experimenting, and improving.
